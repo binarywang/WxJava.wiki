@@ -1,3 +1,5 @@
+更详细的使用方法，请参考单元测试：`me.chanjar.weixin.common.session.SessionTest`
+
 **申明**：下面所讲的关于微信Session的大部分代码都是copy自apache tomcat 7源代码的。
 
 ``WxSession``是``1.1.0``增加的新功能，有了Session的支持，操作方式和``HttpSession``类似。
