@@ -1,1 +1,1 @@
-![test](https://avatars2.githubusercontent.com/u/1343140?s=88&v=4)
+[![test](https://avatars2.githubusercontent.com/u/1343140?s=88&v=4)](https://github.com/Wechat-Group/WxJava/wiki)
