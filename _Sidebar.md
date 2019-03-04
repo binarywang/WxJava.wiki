@@ -1,1 +1,1 @@
-[![coding](https://e.coding.net/?utm_source=WxJava)](https://raw.githubusercontent.com/Wechat-Group/WxJava/master/banners/wiki.jpg)
+[![coding](https://raw.githubusercontent.com/Wechat-Group/WxJava/master/banners/wiki.jpg)](https://e.coding.net/?utm_source=WxJava)
