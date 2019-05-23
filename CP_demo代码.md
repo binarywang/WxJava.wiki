@@ -1,4 +1,6 @@
-可以运行本项目的 demo 代码来对`WxJava、`的有一个更好的了解。
+如果想在spring项目中使用相关代码，请参考[Demo项目](https://github.com/binarywang/weixin-java-cp-demo)。
+
+可以运行本项目的 demo 代码来对`WxJava`的有一个更好的了解。
 
 相关代码在：
 
