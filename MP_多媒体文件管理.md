@@ -1,4 +1,5 @@
 ## 上传多媒体文件
+
 ```java
 InputStream inputStream = ...;
 File file = ...;
@@ -12,6 +13,7 @@ res.getThumbMediaId();
 ```
 
 ## 下载多媒体文件
+
 ```java
 // 获得一个在系统临时目录的文件
 File file = wxMpService.getMaterialService().mediaDownload(media_id);
