@@ -11,7 +11,7 @@ wxMpService.getMenuService().menuCreate(wxMenu);
 wxMpService.getMenuService().menuDelete();
 ```
 
-## 获得自定义菜单
+##  获得自定义菜单
 ```java
 WxMenu wxMenu = wxMpService.getMenuService().menuGet();
 ```
