@@ -1,6 +1,6 @@
 ## Hello World
 ```java
-WxMpInMemoryConfigStorage config = new WxMpInMemoryConfigStorage();
+WxMpDefaultConfigImpl config = new WxMpDefaultConfigImpl();
 config.setAppId("..."); // 设置微信公众号的appid
 config.setSecret("..."); // 设置微信公众号的app corpSecret
 config.setToken("..."); // 设置微信公众号的token
@@ -21,14 +21,14 @@ _注意：由于api更新多次，该示例代码部分有问题，仅供参考_
 ```java
 public class WxMpServlet extends HttpServlet {
 
-  protected WxMpInMemoryConfigStorage config;
+  protected WxMpDefaultConfigImpl config;
   protected WxMpService wxMpService;
   protected WxMpMessageRouter wxMpMessageRouter;
 
   @Override public void init() throws ServletException {
     super.init();
 
-    config = new WxMpInMemoryConfigStorage();
+    config = new WxMpDefaultConfigImpl();
     config.setAppId("..."); // 设置微信公众号的appid
     config.setSecret("..."); // 设置微信公众号的app corpSecret
     config.setToken("..."); // 设置微信公众号的token
