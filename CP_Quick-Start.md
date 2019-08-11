@@ -3,7 +3,7 @@
 
 ## Hello World
 ```java
-WxCpInMemoryConfigStorage config = new WxCpInMemoryConfigStorage();
+WxCpDefaultConfigImpl config = new WxCpDefaultConfigImpl();
 config.setCorpId("...");      // 设置微信企业号的appid
 config.setCorpSecret("...");  // 设置微信企业号的app corpSecret
 config.setAgentId("...");     // 设置微信企业号应用ID
@@ -29,7 +29,7 @@ public class WxCpServlet extends HttpServlet {
   @Override public void init() throws ServletException {
     super.init();
 
-    config = new WxCpInMemoryConfigStorage();
+    config = new WxCpDefaultConfigImpl();
     config.setCorpId("...");      // 设置微信企业号的appid
     config.setCorpSecret("...");  // 设置微信企业号的app corpSecret
     config.setAgentId("...");     // 设置微信企业号应用ID
