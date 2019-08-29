@@ -26,8 +26,8 @@ if (reMsg != null) {
 ```java
 WxMpXmlOutMessage.TEXT()
   .content("content")
-  .fromUser("from")
-  .toUser("to")
+  .fromUser("to")
+  .toUser("from")
   .build();
 ```
 
@@ -36,8 +36,8 @@ WxMpXmlOutMessage.TEXT()
 ```java
 WxMpXmlOutMessage.IMAGE()
   .mediaId("ddfefesfsdfef")
-  .fromUser("from")
-  .toUser("to")
+  .fromUser("to")
+  .toUser("from")
   .build();
 ```
 
@@ -46,8 +46,8 @@ WxMpXmlOutMessage.IMAGE()
 ```java
 WxMpXmlOutMessage.VOICE()
   .mediaId("ddfefesfsdfef")
-  .fromUser("from")
-  .toUser("to")
+  .fromUser("to")
+  .toUser("from")
   .build();
 ```
 
@@ -56,8 +56,8 @@ WxMpXmlOutMessage.VOICE()
 ```java
 WxMpXmlOutMessage.VIDEO()
   .mediaId("media_id")
-  .fromUser("fromUser")
-  .toUser("toUser")
+  .fromUser("toUser")
+  .toUser("fromUser")
   .title("title")
   .description("ddfff")
   .build();
@@ -65,8 +65,8 @@ WxMpXmlOutMessage.VIDEO()
 ### 音乐消息
 ```java
 WxMpXmlOutMessage.MUSIC()
-  .fromUser("fromUser")
-  .toUser("toUser")
+  .fromUser("toUser")
+  .toUser("fromUser")
   .title("title")
   .description("ddfff")
   .hqMusicUrl("hQMusicUrl")
@@ -84,8 +84,8 @@ item.setTitle("title");
 item.setUrl("url");
 
 WxMpXmlOutNewsMessage m = WxMpXmlOutMessage.NEWS()
-  .fromUser("fromUser")
-  .toUser("toUser")
+  .fromUser("toUser")
+  .toUser("fromUser")
   .addArticle(item)
   .build();
 ```
