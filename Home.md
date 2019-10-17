@@ -7,6 +7,16 @@
 1. [微信开放平台(open) 开发文档](https://github.com/Wechat-Group/WxJava/wiki/%E5%BE%AE%E4%BF%A1%E5%BC%80%E6%94%BE%E5%B9%B3%E5%8F%B0%E5%BC%80%E5%8F%91%E6%96%87%E6%A1%A3)
 1. [微信小程序(miniapp) 开发文档](https://github.com/Wechat-Group/WxJava/wiki/%E5%B0%8F%E7%A8%8B%E5%BA%8F%E5%BC%80%E5%8F%91%E6%96%87%E6%A1%A3)
 
+## 重要信息
+之前使用老版本，升级新版本的同学请注意，为规范代码， 部分代码做了重构，命名发生变化，具体如下：
+1. `WxMpInMemoryConfigStorage` => `WxMpDefaultConfigImpl`；
+2. `WxCpInMemoryConfigStorage` => `WxCpDefaultConfigImpl`；
+3. `WxCpJedisConfigStorage` => `WxCpRedisConfigImpl`；
+4. `WxCpTpInMemoryConfigStorage` => `WxCpTpDefaultConfigImpl`；
+5. `WxMaInMemoryConfig` => `WxMaDefaultConfigImpl`；
+6. `WxMaInRedisConfig` => `WxMaRedisConfigImpl`；
+7. `WxMpInRedisConfigStorage` => `WxMpRedisConfigImpl`
+
 ## 常见异常问题的解决办法
 
 1. [加解密时出现`Illegal key size`异常的处理办法](https://github.com/Wechat-Group/WxJava/wiki/加解密的异常处理办法)
@@ -14,7 +24,6 @@
 1. [出现`NoClassDefFoundError`、`NoSuchFieldError`、`NoSuchMethdError`或`ClassNotFoundException`的解决办法](https://github.com/Wechat-Group/WxJava/wiki/NoClassDefFoundError%E3%80%81NoSuchMethodError%E6%88%96ClassNotFoundException%E7%AD%89%E5%BC%82%E5%B8%B8%E7%9A%84%E8%A7%A3%E5%86%B3%E5%8A%9E%E6%B3%95)
 
 ## 其他常见问题
-1. 之前使用老版本，升级新版本的同学请注意：为规范代码， `WxMpInMemoryConfigStorage` 类已更名为 `WxMpDefaultConfigImpl`;
 1. **在微信后台设置安全域名时，注意不要将http等字符带入，首先要理解域名的含义，应该是`www.abcde.com`类似这样的**
 1. [WxConsts常用常量定义](https://binarywang.github.io/weixin-java-common-javadoc/me/chanjar/weixin/common/api/WxConsts.html)
 1. [Http框架的选用说明](https://github.com/Wechat-Group/WxJava/wiki/http%E6%A1%86%E6%9E%B6%E7%9A%84%E9%80%89%E7%94%A8%E8%AF%B4%E6%98%8E)
