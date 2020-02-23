@@ -11,7 +11,7 @@ user.setMobile("87350908979");
 user.setPosition("demo.user");
 user.setTel("3300393");
 user.addExtAttr("爱好", "旅游");
-wxCpService.userCreate(user);
+wxCpService.getUserService().create(user);
 ```
 
 ## 更新用户
