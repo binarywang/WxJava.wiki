@@ -3,8 +3,8 @@
 ```java
 WxCpDepart depart = new WxCpDepart();
 depart.setName("子部门" + System.currentTimeMillis());
-depart.setParentId(1);
-depart.setOrder(1);
+depart.setParentId(1L);
+depart.setOrder(1L);
 Integer departId = wxCpService.getDepartmentService().create(depart);
 ```
 
