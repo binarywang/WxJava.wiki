@@ -1,3 +1,4 @@
+
 ## 各模块开发文档
 1. [微信公众号(mp) 开发文档（包含网页授权、网站登录等相关接口）](https://github.com/Wechat-Group/WxJava/wiki/%E5%85%AC%E4%BC%97%E5%8F%B7%E5%BC%80%E5%8F%91%E6%96%87%E6%A1%A3)
 1. [微信企业号/企业微信(cp) 开发文档](https://github.com/Wechat-Group/WxJava/wiki/%E4%BC%81%E4%B8%9A%E5%8F%B7%E5%BC%80%E5%8F%91%E6%96%87%E6%A1%A3)
@@ -35,3 +36,7 @@
 1. [Session](https://github.com/Wechat-Group/WxJava/wiki/WxSession)
 1. [配置日志](https://github.com/Wechat-Group/WxJava/wiki/配置日志)
 1. [消息排重](https://github.com/Wechat-Group/WxJava/wiki/消息排重)
+
+------------------------
+
+后记：没错！正如你所发现的，该文档可以随便编辑，但请手下留情，不要作恶，只修改或添加你认为有用的东西，任何修改都留有记录！请谨慎修改！！！
