@@ -1,0 +1,1 @@
+如果出现`java.security.InvalidKeyException: Invalid AES key length: 3 bytes`的异常，要注意有没有为aesKey赋值
