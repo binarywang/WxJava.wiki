@@ -4,7 +4,7 @@ InputStream inputStream = ...;
 File file = ...;
 WxMediaUploadResult res = wxCpService.getMediaService().upload(mediaType, fileType, inputStream);
 // 或者
-res = wxCpService..getMediaService().upload(mediaType, file);
+res = wxCpService.getMediaService().upload(mediaType, file);
 res.getType();
 res.getCreatedAt();
 res.getMediaId();
