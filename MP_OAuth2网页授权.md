@@ -19,17 +19,17 @@ WxMpOAuth2AccessToken wxMpOAuth2AccessToken = wxMpService.getOAuth2Service().get
 ## 获得用户基本信息
 
 ```java
-WxMpUser wxMpUser = wxMpService.getOauth2Service().getUserInfo(wxMpOAuth2AccessToken, null);
+WxMpUser wxMpUser = wxMpService.getOAuth2Service().getUserInfo(wxMpOAuth2AccessToken, null);
 ```
 
 ## 刷新access token
 
 ```java
-wxMpOAuth2AccessToken = wxMpService.getOauth2Service().refreshAccessToken(wxMpOAuth2AccessToken.getRefreshToken());
+wxMpOAuth2AccessToken = wxMpService.getOAuth2Service().refreshAccessToken(wxMpOAuth2AccessToken.getRefreshToken());
 ```
 
 ## 验证access token
 
 ```java
-boolean valid = wxMpService.getOauth2Service().validateAccessToken(wxMpOAuth2AccessToken);
+boolean valid = wxMpService.getOAuth2Service().validateAccessToken(wxMpOAuth2AccessToken);
 ```
