@@ -1,3 +1,8 @@
+## 微信网页授权 - 流程时序图（via. nthack）
+(如有错误请指教)
+![](https://github.com/nthack/justapictureRepo/blob/main/wx.jpg?raw=true)
+
+
 ## 构造网页授权url
 
 首先构造网页授权url，然后构成超链接让用户点击：
