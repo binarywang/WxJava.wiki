@@ -15,11 +15,11 @@
 ```java
 WxCpMessageRouter router = new WxCpMessageRouter();
 router
-    // 4个条件必须全部匹配的路由规则
     .rule()
       .agentId(1)
       .handler(hander)
     .end()
+    // 4个条件必须全部匹配的路由规则
     .rule()
       .msgType(WxConsts.XML_MSG_TEXT)
       .event(WxConsts.EVT_SUBSCRIBE)
