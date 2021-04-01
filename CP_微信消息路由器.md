@@ -2,7 +2,7 @@
 
 如果使用``if ... else ...``来实现的话非常难以维护，这时可以使用``WxMessageRouter``来对消息进行路由。
 
-``WxMessageRouter``支持从4个角度对消息进行匹配，然后交给事先指定的``WxMessageHandler``：
+``WxMessageRouter``支持从5个角度对消息进行匹配，然后交给事先指定的``WxMessageHandler``：
 
 1. agentId
 1. msgType
