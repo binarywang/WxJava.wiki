@@ -11,7 +11,7 @@
 ```java
 WxMpService wxMpService = ...;
 String url = ...;
-wxMpService.getOauth2Service().buildAuthorizationUrl(url, WxConsts.OAuth2Scope.SNSAPI_USERINFO, null)
+wxMpService.getOAuth2Service().buildAuthorizationUrl(url, WxConsts.OAuth2Scope.SNSAPI_USERINFO, null)
 ```
 
 ## 获得access token
