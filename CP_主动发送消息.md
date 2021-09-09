@@ -1,9 +1,10 @@
 和公众号不同，企业号消息发送接口本身就带有群发功能。
 
 ```java
+wxCpMessageService = new WxCpMessageServiceImpl(wxCpService);
 WxCpMessage message = ...;
 // 设置消息的内容等信息
-wxCpService.messageSend(message);
+wxCpMessageService.send(message);
 ```
 
 ## WxXmlOutTextMessage
@@ -13,7 +14,7 @@ wxCpService.messageSend(message);
 ### 文本消息
 
 ```java
-WxCpMessage
+WxCpMessage wxCpMessage = WxCpMessage
   .TEXT()
   .agentId(...) // 企业号应用ID
   .toUser("非必填，UserID列表（消息接收者，多个接收者用‘|’分隔）。特殊情况：指定为@all，则向关注该企业应用的全部成员发送")
@@ -21,6 +22,7 @@ WxCpMessage
   .toTag("非必填，TagID列表，多个接受者用‘|’分隔。当touser为@all时忽略本参数")
   .content("sfsfdsdf")
   .build();
+wxCpMessageService.send(message);
 ```
 ### 图片消息
 ```java
