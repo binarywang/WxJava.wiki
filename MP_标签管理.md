@@ -17,5 +17,5 @@ Boolean res = this.wxService.getUserTagService().tagUpdate(tagId, tagName);
 
 ## 删除指定标签
 ```java
-Boolean res = wxService.getUserTagService().tagDelete(tagId);
+Boolean res = this.wxService.getUserTagService().tagDelete(tagId);
 ```
