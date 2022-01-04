@@ -1,0 +1,1 @@
+Boolean res = wxService.getUserTagService().tagDelete(tagId);
