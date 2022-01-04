@@ -14,3 +14,8 @@ List<WxUserTag> res = this.wxService.getUserTagService().tagGet();
 ```java
 Boolean res = this.wxService.getUserTagService().tagUpdate(tagId, tagName);
 ```
+
+## 删除指定标签
+```java
+Boolean res = wxService.getUserTagService().tagDelete(tagId);
+```
