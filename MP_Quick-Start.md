@@ -39,7 +39,8 @@ public void init() throws ServletException {
     wxMpService.setWxMpConfigStorage(config);
 
     WxMpMessageHandler handler = new WxMpMessageHandler() {
-      @Override public WxMpXmlOutMessage handle(WxMpXmlMessage wxMessage, Map<String, Object> context, WxMpService wxMpService) {
+      @Override 
+public WxMpXmlOutMessage handle(WxMpXmlMessage wxMessage, Map<String, Object> context, WxMpService wxMpService) {
         WxMpXmlOutTextMessage m
             = WxMpXmlOutMessage.TEXT().content("测试加密消息").fromUser(wxMessage.getToUser())
             .toUser(wxMessage.getFromUser()).build();
