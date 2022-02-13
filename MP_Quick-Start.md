@@ -25,7 +25,8 @@ public class WxMpServlet extends HttpServlet {
   protected WxMpService wxMpService;
   protected WxMpMessageRouter wxMpMessageRouter;
 
-  @Override public void init() throws ServletException {
+  @Override 
+public void init() throws ServletException {
     super.init();
 
     config = new WxMpDefaultConfigImpl();
