@@ -1,1 +1,0 @@
-获取用户基本信息中的wxMpOAuth2AccessToken是不是应该是wxOAuth2AccessToken
