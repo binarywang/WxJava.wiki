@@ -27,7 +27,7 @@
 
 ## 其他常见问题
 1. **在微信后台设置安全域名时，注意不要将http等字符带入，首先要理解域名的含义，应该是`www.abcde.com`类似这样的**
-1. [WxConsts常用常量定义](https://binarywang.github.io/weixin-java-common-javadoc/me/chanjar/weixin/common/api/WxConsts.html)
+1. [WxConsts常用常量定义](http://binary.ac.cn/weixin-java-common-javadoc/me/chanjar/weixin/common/api/WxConsts.html)
 1. [Http框架的选用说明](https://github.com/Wechat-Group/WxJava/wiki/http%E6%A1%86%E6%9E%B6%E7%9A%84%E9%80%89%E7%94%A8%E8%AF%B4%E6%98%8E)
 1. [HttpClient参数配置（寻找超时等相关参数设置方法的，请点击进入）](https://github.com/Wechat-Group/WxJava/wiki/HttpClient相关参数的设置方法)
 1. [对Maven不熟的，建议学习此视频](http://www.imooc.com/learn/443)
