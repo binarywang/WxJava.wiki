@@ -14,4 +14,4 @@ wxMpService.getTemplateMsgService().sendTemplateMsg(templateMessage);
 `/weixin-java-mp/src/test/java/me/chanjar/weixin/mp/api/impl/WxMpTemplateMsgServiceImplTest.java`
 
 或者参考在线的javadoc：
-https://binarywang.github.io/weixin-java-mp-javadoc/me/chanjar/weixin/mp/api/impl/WxMpTemplateMsgServiceImpl.html
+http://binary.ac.cn/weixin-java-mp-javadoc/me/chanjar/weixin/mp/api/impl/WxMpTemplateMsgServiceImpl.html
