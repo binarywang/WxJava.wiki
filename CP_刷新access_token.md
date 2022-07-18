@@ -5,7 +5,7 @@
 如果你的确需要自己手工刷新access token，则可以：
 
 ```java
-wxCpService.accessTokenRefresh();
+wxCpService.getAccessToken(true);
 ```
 
 获得的新的access token会更新到``WxCpConfigStorage``中。
