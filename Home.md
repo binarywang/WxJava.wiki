@@ -24,6 +24,7 @@
 1. [升级 `commons-codec` 至 1.13 版本后,加解密时出现 `java.lang.IllegalArgumentException: Last encoded character (before the paddings if any) is a valid base 64 alphabet but not a possible value. Expected the discarded bits to be zero.` 异常的解决办法](https://github.com/Wechat-Group/WxJava/issues/1454)
 1. [org.xml.sax.SAXNotRecognizedException: unrecognized feature](https://github.com/Wechat-Group/WxJava/issues/1734)
 1. [小程序解密有关信息时出现JsonSyntaxException异常时请参考这里](https://github.com/Wechat-Group/WxJava/issues/359)，或者[查看官方文档相关说明](https://developers.weixin.qq.com/miniprogram/dev/framework/open-ability/signature.html)，或者https://www.cnblogs.com/guansixu/articles/6484872.html
+1. [微信小程序更新wx.getUserProfile，无法获取到小程序用户信息](https://github.com/Wechat-Group/WxJava/issues/2069#top)
 
 ## 其他常见问题
 1. **在微信后台设置安全域名时，注意不要将http等字符带入，首先要理解域名的含义，应该是`www.abcde.com`类似这样的**
