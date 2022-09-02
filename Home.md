@@ -26,7 +26,7 @@
 1. [小程序解密有关信息时出现JsonSyntaxException异常时请参考这里](https://github.com/Wechat-Group/WxJava/issues/359)，或者[查看官方文档相关说明](https://developers.weixin.qq.com/miniprogram/dev/framework/open-ability/signature.html)，或者https://www.cnblogs.com/guansixu/articles/6484872.html
 1. [微信小程序更新wx.getUserProfile，无法获取到小程序用户信息](https://github.com/Wechat-Group/WxJava/issues/2069#top)
 1. [微信小程序支持多账号的解决办法，其他项目支持多账号同理](https://github.com/binarywang/weixin-java-miniapp-demo/blob/master/src/main/java/com/github/binarywang/demo/wx/miniapp/config/WxMaConfiguration.java)
-1. [企业微信集群部署，accessToken失效解决方案：共享accessToken到redis，其他同理](https://github.com/binarywang/weixin-java-mp-demo/blob/master/src/main/java/com/github/binarywang/demo/wx/mp/config/WxMpConfiguration.java)，或者自行重写WxRedisConfigImpl逻辑，实现共享到redis
+1. [企业微信集群部署，accessToken失效解决方案：共享accessToken到redis，其他同理](https://github.com/binarywang/weixin-java-mp-demo/blob/master/src/main/java/com/github/binarywang/demo/wx/mp/config/WxMpConfiguration.java)，或者[请参考这里](https://github.com/Wechat-Group/WxJava/issues/2753)
 
 ## 其他常见问题
 1. **在微信后台设置安全域名时，注意不要将http等字符带入，首先要理解域名的含义，应该是`www.abcde.com`类似这样的**
