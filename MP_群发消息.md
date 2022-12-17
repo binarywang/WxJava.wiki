@@ -56,36 +56,37 @@ WxMpMassSendResult massResult = wxMpService.getMassMessageService().massOpenIdsM
 
 ## 图文消息
 ```java
-// 上传图文消息的封面图片
-WxMediaUploadResult uploadMediaRes = wxMpService.getMaterialService().mediaUpload(WxConsts.MEDIA_IMAGE, "jpg", inputStream);
 
-// 上传图文消息的正文图片(返回的url拼在正文的<img>标签中)
-WxMediaImgUploadResult imagedMediaRes = wxMpService.getMaterialService().mediaImgUpload(file);
-String url=imagedMediaRes.getUrl();
+    // 上传图文消息的封面图片
+    WxMediaUploadResult uploadMediaRes = wxMpService.getMaterialService().mediaUpload(WxConsts.MediaFileType.IMAGE, "jpg", inputStream);
 
-WxMpMassNews news = new WxMpMassNews();
-WxMpMassNews.WxMpMassNewsArticle article1 = new WxMpMassNews.WxMpMassNewsArticle();
-article1.setTitle("标题1");
-article1.setContent("内容1");
-article1.setThumbMediaId(uploadMediaRes.getMediaId());
-news.addArticle(article1);
+    // 上传图文消息的正文图片(返回的url拼在正文的<img>标签中)
+    WxMediaImgUploadResult imagedMediaRes = wxMpService.getMaterialService().mediaImgUpload(file);
+    String url=imagedMediaRes.getUrl();
 
-WxMpMassNews.WxMpMassNewsArticle article2 = new WxMpMassNews.WxMpMassNewsArticle();
-article2.setTitle("标题2");
-article2.setContent("内容2");
-article2.setThumbMediaId(uploadMediaRes.getMediaId());
-article2.setShowCoverPic(true);
-article2.setAuthor("作者2");
-article2.setContentSourceUrl("www.baidu.com");
-article2.setDigest("摘要2");
-news.addArticle(article2);
+    WxMpMassNews news = new WxMpMassNews();
+    WxMpNewsArticle article1 = new WxMpNewsArticle();
+    article1.setTitle("标题1");
+    article1.setContent("内容1");
+    article1.setThumbMediaId(uploadMediaRes.getMediaId());
+    news.addArticle(article1);
 
-WxMpMassUploadResult massUploadResult = wxMpService.getMassMessageService().massNewsUpload(news);
+    WxMpNewsArticle article2 = new WxMpNewsArticle();
+    article2.setTitle("标题2");
+    article2.setContent("内容2");
+    article2.setThumbMediaId(uploadMediaRes.getMediaId());
+    article2.setShowCoverPic(true);
+    article2.setAuthor("作者2");
+    article2.setContentSourceUrl("www.baidu.com");
+    article2.setDigest("摘要2");
+    news.addArticle(article2);
 
-WxMpMassOpenIdsMessage massMessage = new WxMpMassOpenIdsMessage();
-massMessage.setMsgType(WxConsts.MASS_MSG_NEWS);
-massMessage.setMediaId(uploadResult.getMediaId());
-massMessage.getToUsers().add(openid);
+    WxMpMassUploadResult massUploadResult = wxMpService.getMassMessageService().massNewsUpload(news);
 
-WxMpMassSendResult massResult = wxMpService.getMassMessageService().massOpenIdsMessageSend(massMessage);
+    WxMpMassOpenIdsMessage massMessage = new WxMpMassOpenIdsMessage();
+    massMessage.setMsgType(WxConsts.MassMsgType.MPNEWS);
+    massMessage.setMediaId(uploadResult.getMediaId());
+    massMessage.getToUsers().add(openid);
+
+    WxMpMassSendResult massResult = wxMpService.getMassMessageService().massOpenIdsMessageSend(massMessage);
 ```
