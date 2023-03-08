@@ -7,5 +7,5 @@
 1. aes encoding key
 1. access token
 
-在[Quick Start](https://github.com/Wechat-Group/weixin-java-tools/wiki/CP_Quick-Start)的例子里我们使用的是 
+在[Quick Start](https://github.com/Wechat-Group/WxJava/wiki/CP_Quick-Start)的例子里我们使用的是 
  ``WxCpDefaultConfigImpl``。在正式生产环境中，你可以提供自己的实现，比如在集群环境下将这些信息存储到数据库或分布式缓存里，以便各个节点能够共享access token。
