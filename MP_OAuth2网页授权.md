@@ -25,7 +25,7 @@ WxOAuth2AccessToken wxOAuth2AccessToken = wxMpService.getOAuth2Service().getAcce
 ## 获得用户基本信息
 
 ```java
-WxMpUser wxMpUser = wxMpService.getOAuth2Service().getUserInfo(wxMpOAuth2AccessToken, null);
+WxOAuth2UserInfo wxMpUser = wxMpService.getOAuth2Service().getUserInfo(wxMpOAuth2AccessToken, null);
 ```
 
 ## 刷新access token
