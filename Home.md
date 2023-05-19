@@ -15,6 +15,7 @@
 5. `WxMaInMemoryConfig` => `WxMaDefaultConfigImpl`；
 6. `WxMaInRedisConfig` => `WxMaRedisConfigImpl`；
 7. `WxMpInRedisConfigStorage` => `WxMpRedisConfigImpl`
+8. `WxMpOAuth2AccessToken` => `WxOAuth2AccessToken`
 
 ## 常见异常问题的解决办法
 
