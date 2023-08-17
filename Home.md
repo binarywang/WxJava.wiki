@@ -26,7 +26,7 @@
 1. [org.xml.sax.SAXNotRecognizedException: unrecognized feature](https://github.com/Wechat-Group/WxJava/issues/1734)
 1. [小程序解密有关信息时出现JsonSyntaxException异常时请参考这里](https://github.com/Wechat-Group/WxJava/issues/359)，或者[查看官方文档相关说明](https://developers.weixin.qq.com/miniprogram/dev/framework/open-ability/signature.html)，或者https://www.cnblogs.com/guansixu/articles/6484872.html
 1. [微信小程序更新wx.getUserProfile，无法获取到小程序用户信息](https://github.com/Wechat-Group/WxJava/issues/2069#top)
-1. [微信小程序支持多账号的解决办法，其他项目支持多账号同理](https://github.com/binarywang/weixin-java-miniapp-demo/blob/master/src/main/java/com/github/binarywang/demo/wx/miniapp/config/WxMaConfiguration.java)
+1. [微信小程序支持多账号的解决办法，其他项目支持多账号同理](https://github.com/binarywang/weixin-java-miniapp-demo/blob/master/src/main/java/com/github/binarywang/demo/wx/miniapp/config/WxMaConfiguration.java)，多账号[请参考](https://github.com/Wechat-Group/WxJava/tree/develop/others/weixin-java-config)
 1. [企业微信集群部署，accessToken失效解决方案：共享accessToken到redis，其他同理](https://github.com/binarywang/weixin-java-cp-demo/blob/master/src/main/java/com/github/binarywang/demo/wx/cp/config/mutil/WxCpConfiguration.java)，或者[请参考](https://github.com/Wechat-Group/WxJava/issues/2753)[这里](https://github.com/Wechat-Group/WxJava/issues/2594)
 
 ## 其他常见问题
