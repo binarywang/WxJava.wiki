@@ -11,6 +11,7 @@ WxMpXmlOutMessage reMsg = router.route(inMsg);
 if (reMsg != null) {
   // 说明是同步回复的消息
   // 将xml写入HttpServletResponse
+  response.setCharacterEncoding("UTF-8");
   response.getWriter().write(reMsg.toXml());
 } else {
   // 说明是异步回复的消息，直接将空字符串写入HttpServletResponse
