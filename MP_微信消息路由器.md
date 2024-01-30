@@ -61,7 +61,7 @@ router.route(message);
 2. 规则的结束必须用``Rule.end()``或者``Rule.next()``，否则不会生效
 3. 具体使用可以看源代码中的``WxMpMessageRouterTest``单元测试，或者查看Javadoc
 
-关于如何构造``WxMpXmlMessage``请看[消息的加解密](https://github.com/Wechat-Group/WxJava/wiki/MP_消息的加解密)。
+关于如何构造``WxMpXmlMessage``请看[消息的加解密](./MP_消息的加解密)。
 
 
 ## WxMessageHandler
@@ -84,7 +84,7 @@ public interface WxMpMessageHandler {
 }
 ```
 
-关于``WxSessionManager``请看[WxSession的使用](https://github.com/Wechat-Group/WxJava/wiki/WxSession)。
+关于``WxSessionManager``请看[WxSession的使用](./WxSession)。
 
 ## WxMessageInterceptor
 
@@ -106,4 +106,4 @@ public interface WxMpMessageInterceptor {
 }
 ```
 
-关于``WxSessionManager``请看[WxSession的使用](https://github.com/Wechat-Group/WxJava/wiki/WxSession)。
+关于``WxSessionManager``请看[WxSession的使用](./WxSession)。
