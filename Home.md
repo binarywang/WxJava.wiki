@@ -6,17 +6,6 @@
 1. [微信开放平台(open)](0_%E5%BE%AE%E4%BF%A1%E5%BC%80%E6%94%BE%E5%B9%B3%E5%8F%B0%E5%BC%80%E5%8F%91%E6%96%87%E6%A1%A3)
 1. [微信小程序(miniapp)](0_%E5%B0%8F%E7%A8%8B%E5%BA%8F%E5%BC%80%E5%8F%91%E6%96%87%E6%A1%A3)
 
-## 重要信息
-之前使用老版本，升级新版本的同学请注意，为规范代码， 部分代码做了重构，命名发生变化，具体如下：
-1. `WxMpInMemoryConfigStorage` => `WxMpDefaultConfigImpl`；
-2. `WxCpInMemoryConfigStorage` => `WxCpDefaultConfigImpl`；
-3. `WxCpJedisConfigStorage` => `WxCpRedisConfigImpl`；
-4. `WxCpTpInMemoryConfigStorage` => `WxCpTpDefaultConfigImpl`；
-5. `WxMaInMemoryConfig` => `WxMaDefaultConfigImpl`；
-6. `WxMaInRedisConfig` => `WxMaRedisConfigImpl`；
-7. `WxMpInRedisConfigStorage` => `WxMpRedisConfigImpl`
-8. `WxMpOAuth2AccessToken` => `WxOAuth2AccessToken`
-
 ## 常见异常问题的解决办法
 
 1. [加解密时出现`Illegal key size`异常的处理办法](./加解密的异常处理办法)
@@ -42,6 +31,17 @@
 1. [Session](WxSession)
 1. [配置日志](配置日志)
 1. [消息排重](消息排重)
+
+## 其他信息
+之前使用老版本，升级新版本的同学请注意，为规范代码， 部分代码做了重构，命名发生变化，具体如下：
+1. `WxMpInMemoryConfigStorage` => `WxMpDefaultConfigImpl`；
+2. `WxCpInMemoryConfigStorage` => `WxCpDefaultConfigImpl`；
+3. `WxCpJedisConfigStorage` => `WxCpRedisConfigImpl`；
+4. `WxCpTpInMemoryConfigStorage` => `WxCpTpDefaultConfigImpl`；
+5. `WxMaInMemoryConfig` => `WxMaDefaultConfigImpl`；
+6. `WxMaInRedisConfig` => `WxMaRedisConfigImpl`；
+7. `WxMpInRedisConfigStorage` => `WxMpRedisConfigImpl`
+8. `WxMpOAuth2AccessToken` => `WxOAuth2AccessToken`
 
 ------------------------
 **后记：没错！正如你所发现的，该文档可以随便编辑，但请手下留情，不要作恶，只修改或添加你认为有用的东西，任何修改都留有记录！请谨慎修改！！！**
