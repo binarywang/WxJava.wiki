@@ -7,7 +7,8 @@
     log.info("接收微信请求：[openid=[{}], [openid=[{}],[signature=[{}], encType=[{}], msgSignature=[{}],"
       + " timestamp=[{}], nonce=[{}], requestBody=[{}] ",
       appid, openid, signature, encType, msgSignature, timestamp, nonce, requestBody);
- // 请求里面没有对应信息。
+
+      // 请求里面没有对应信息。
  //   if (!this.wxMpService.switchover(appid)) { //appid 
  //       throw new IllegalArgumentException(String.format("未找到对应appid=[%s]的配置，请核实！", appid));
  //    }
