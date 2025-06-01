@@ -60,7 +60,7 @@ router.route(message);
 1. 配置路由规则时要按照从细到粗的原则，否则可能消息可能会被提前处理
 2. 规则的结束必须用``Rule.end()``或者``Rule.next()``，否则不会生效
 3. 具体使用可以看源代码中的``WxMpMessageRouterTest``单元测试，或者查看Javadoc
-4. 被动回复要加上.async(false),
+4. 同步回复消息（被动回复）的每条规则还要加上.async(false)
 
 关于如何构造``WxMpXmlMessage``请看[消息的加解密](./MP_消息的加解密)。
 
