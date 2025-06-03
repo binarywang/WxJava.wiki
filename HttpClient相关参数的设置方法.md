@@ -37,6 +37,16 @@ config.setApacheHttpClientBuilder(clientBuilder); //设置自定义的ApacheHttp
 
 ```
 
+对于微信支付，可以通过设置 `WxPayConfig` 中的 `apiV3HttpClientBuilderCustomizer` 属性，实现HttpClientBuilderCustomizer来进行配置：
+```
+payConfig.setApiV3HttpClientBuilderCustomizer(clientBuilder -> {
+    clientBuilder.setMaxConnTotal(300);
+    clientBuilder.setMaxConnPerRoute(250);
+    clientBuilder.setConnectionTimeToLive(45, TimeUnit.SECONDS);
+});
+wxPayService.setConfig(payConfig);
+```
+
 ## 2.关于在spring中的使用
 
 方法一,可以自己实现ApacheHttpClientBuilder接口然后在Wx\*\*ConfigStorage中设置.**推荐此方法**
