@@ -37,7 +37,7 @@ config.setApacheHttpClientBuilder(clientBuilder); //设置自定义的ApacheHttp
 
 ```
 
-对于微信支付，可以通过设置 `WxPayConfig` 中的 `apiV3HttpClientBuilderCustomizer` 属性，实现HttpClientBuilderCustomizer来进行配置，具体配置方法参考 `Apache HttpClient` 组件中 `HttpClientBuilder` 的配置：
+对于微信支付，可以通过设置 `WxPayConfig` 中的 `apiV3HttpClientBuilderCustomizer` 属性，实现 `HttpClientBuilderCustomizer` 来进行配置，具体配置方法参考 `Apache HttpClient` 组件中 `HttpClientBuilder` 的配置：
 ```java
 payConfig.setApiV3HttpClientBuilderCustomizer(clientBuilder -> {
     clientBuilder.setMaxConnTotal(300);
