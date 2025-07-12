@@ -33,6 +33,9 @@
 1. [配置日志](配置日志)
 1. [消息排重](消息排重)
 
+## 开发中常见问题
+1. [项目无法通过build-java.lang.AssertionError](./打包出现异常java.lang.AssertionError)
+
 ## 其他信息
 之前使用老版本，升级新版本的同学请注意，为规范代码， 部分代码做了重构，命名发生变化，具体如下：
 1. `WxMpInMemoryConfigStorage` => `WxMpDefaultConfigImpl`；
