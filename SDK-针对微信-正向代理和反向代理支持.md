@@ -119,18 +119,25 @@ location ^~ /weixinpay {
 
   ###多实例 Starter 支持
 
-  | 模块      | 单实例字段          | 多实例字段                        | 配置路径              |
-  |---------|----------------|------------------------------|-------------------|
-  | MP      | hosts.*        | ❌ 不支持                        | wx.mp             |
-  | Miniapp | apiHostUrl     | apps.{tenant}.apiHostUrl     | wx.miniapp.apps.* |
-  | Miniapp | accessTokenUrl | apps.{tenant}.accessTokenUrl | wx.miniapp.apps.* |
-  | Pay     | apiHostUrl     | ❌ 无多实例                       | wx.pay            |
-  | CP      | baseApiUrl     | apps.{tenant}.baseApiUrl     | wx.cp.apps.*      |
-  | Channel | apiHostUrl     | apps.{tenant}.apiHostUrl     | wx.channel.apps.* |
-  | Channel | accessTokenUrl | apps.{tenant}.accessTokenUrl | wx.channel.apps.* |
-  | Open    | apiHostUrl     | ❌ 无多实例                       | wx.open           |
-  | Open    | accessTokenUrl | ❌ 无多实例                       | wx.open           |
-  | Qidian  | hosts.*        | ❌ 无多实例                       | wx.qidian         |
+   | 模块      | 核心字段                        | 单实例字段                       | 多实例字段                        | 配置路径              |
+  |---------|-----------------------------|-----------------------------|------------------------------|-------------------|
+  | MP      | apiHost                     | hosts.apiHost               | hosts.apiHost (全局)           | wx.mp.hosts.*     |
+  | MP      | mpHost                      | hosts.mpHost                | hosts.mpHost (全局)            | wx.mp.hosts.*     |
+  | MP      | openHost                    | hosts.openHost              | hosts.openHost (全局)          | wx.mp.hosts.*     |
+  | Miniapp | apiHostUrl                  | apiHostUrl                  | apps.{tenant}.apiHostUrl     | wx.ma.apps.*      |
+  | Miniapp | accessTokenUrl              | accessTokenUrl              | apps.{tenant}.accessTokenUrl | wx.ma.apps.*      |
+  | Pay     | apiHostUrl                  | apiHostUrl                  | 无多实例                         | wx.pay            |
+  | Pay     | notifyUrl                   | notifyUrl                   | 无多实例                         | wx.pay            |
+  | Pay     | payScoreNotifyUrl           | payScoreNotifyUrl           | 无多实例                         | wx.pay            |
+  | Pay     | payScorePermissionNotifyUrl | payScorePermissionNotifyUrl | 无多实例                         | wx.pay            |
+  | CP      | baseApiUrl                  | baseApiUrl                  | apps.{tenant}.baseApiUrl     | wx.cp.apps.*      |
+  | Channel | apiHostUrl                  | apiHostUrl                  | apps.{tenant}.apiHostUrl     | wx.channel.apps.* |
+  | Channel | accessTokenUrl              | accessTokenUrl              | apps.{tenant}.accessTokenUrl | wx.channel.apps.* |
+  | Open    | apiHostUrl                  | apiHostUrl                  | 无多实例                         | wx.open           |
+  | Open    | accessTokenUrl              | accessTokenUrl              | 无多实例                         | wx.open           |
+  | Qidian  | apiHost                     | hosts.apiHost               | 无多实例                         | wx.qidian         |
+  | Qidian  | openHost                    | hosts.openHost              | 无多实例                         | wx.qidian         |
+  | Qidian  | qidianHost                  | hosts.qidianHost            | 无多实例                         | wx.qidian         |
 
 
 ## 正向代理
