@@ -26,6 +26,7 @@
 1. [HttpClient参数配置（寻找超时等相关参数设置方法的，请点击进入）](HttpClient相关参数的设置方法)
 1. [对Maven不熟的，建议学习此视频](http://www.imooc.com/learn/443)
 1. [几个内网端口映射（穿透）服务网站(可以实现将内网服务暴露给外网访问)](%E5%87%A0%E4%B8%AA%E5%86%85%E7%BD%91%E7%AB%AF%E5%8F%A3%E6%98%A0%E5%B0%84%E6%9C%8D%E5%8A%A1%E7%BD%91%E7%AB%99)
+1. [SDK 针对微信 正向代理和反向代理支持](SDK-%E9%92%88%E5%AF%B9%E5%BE%AE%E4%BF%A1-%E6%AD%A3%E5%90%91%E4%BB%A3%E7%90%86%E5%92%8C%E5%8F%8D%E5%90%91%E4%BB%A3%E7%90%86%E6%94%AF%E6%8C%81)
 1. [下载maven jar包出现问题时请设置maven镜像库](%E4%B8%8B%E8%BD%BDmaven-jar%E5%8C%85%E5%87%BA%E7%8E%B0%E9%97%AE%E9%A2%98%E6%97%B6%E8%AF%B7%E8%AE%BE%E7%BD%AEmaven%E9%95%9C%E5%83%8F%E5%BA%93)
 1. [Emoji表情字符存储有问题，或者遇到保存字符串到数据库里出现`\xF0\x9F\x92\x94`类似问题时，请尝试使用这个工具，或者自行修改数据库存储编码为utf8mb4](https://github.com/binarywang/java-emoji-converter)
 1. [httpclient 4.3.1 版本有bug，请不要使用](httpclient-4.3.1-%E7%89%88%E6%9C%AC%E6%9C%89bug-%E8%AF%B7%E4%B8%8D%E8%A6%81%E4%BD%BF%E7%94%A8)
