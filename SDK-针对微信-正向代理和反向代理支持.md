@@ -29,6 +29,14 @@
     open:
       api-host-url: http://proxy.company.com:8080
       access-token-url: http://token-service.company.com/open/token
+
+  # 多实例配置示例
+  wx:
+    miniapp:
+      apps:
+        tenant1:
+          api-host-url: http://tenant1-proxy.company.com:8080
+          access-token-url: http://token-service.company.com/tenant1/token
 ```
 
 **注意事项： `api-host-url` 原则上不建议使用内网域名进行配置，如有必要请在内网部署dns 解析服务器，最简单的为配置`/etc/hosts`**
