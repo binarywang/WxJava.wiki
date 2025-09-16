@@ -41,7 +41,7 @@
           access-token-url: http://token-service.company.com/tenant1/token
 ```
 
-**注意事项： `api-host-url` 原则上不建议使用内网域名或 https 方式（推荐 http://ip）进行配置，如有必要请在内网部署解决dns 解析服务器和自签证书问题，最简单的为配置`/etc/hosts`**
+**注意事项： `api-host-url` 原则上不建议使用内网域名或 https 方式（推荐 http://ip:端口 ）进行配置，如有必要请在内网部署解决dns 解析服务器和自签证书问题，最简单的为配置`/etc/hosts`**
 
 ## 小程序和微信支付配置示例
 ``` yaml
