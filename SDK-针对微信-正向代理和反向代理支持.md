@@ -11,8 +11,8 @@
   wx:
     mp:
       hosts:
-        api-host: http://proxy.company.com:8080
-        mp-host: http://mp-proxy.company.com:8080
+        api-host-url: http://proxy.company.com:8080
+        mp-host-url: http://mp-proxy.company.com:8080
 
     miniapp:
       api-host-url: http://proxy.company.com:8080/weixin
@@ -49,11 +49,12 @@ wx:
   miniapp:
     #.... 此处省略展示
     msgDataFormat: JSON
-    api-host-url: http://10.10.10.10:9401/weixin  # 新增微信小程序地址反向代理地址，移除 proxy 等配置
+    api-host-url: http://10.10.10.10:9401/weixin  # 新增微信小程序地址反向代理地址，对标默认的https://api.weixin.qq.com
   pay:
     #.... 此处省略展示
     notify-url: https://you.domain.com/api/order/notify  # 域名为后端服务器（外网https域名）地址，需要堡垒机映射到对应服务上
-    api-host-url: http://10.10.10.10:9402/weixinpay #微信支付API地址反向代理地址
+    api-host-url: http://10.10.10.10:9402 #微信支付API地址反向代理地址,对标https://api.mch.weixin.qq.com
+    api-host-url-path: /weixinpay #微信支付API地址反向代理地址路径，因此处有些反向代理地址有路径分发，v3由于会对路径签名验证，所以地址后的路径通过此字段拆分不会被签名
 ```
 
 ### OpenResty 配置参考
@@ -105,6 +106,7 @@ location ^~ /weixinpay {
   | Miniapp | apiHostUrl                       | apiHostUrl                       | https://api.weixin.qq.com     | 小程序 API 域名      |
   | Miniapp | accessTokenUrl                   | accessTokenUrl                   | -                             | 自定义 Token 获取地址  |
   | Pay     | apiHostUrl (统一)                 | apiHostUrl (统一)                 | https://api.mch.weixin.qq.com | 支付 API 域名 (已统一) |
+  | Pay     | apiHostUrlPath (统一)             | apiHostUrlPath (统一)             | -                             | 支付 API 域名反向代理分发路径 (已统一) |
   | Pay     | notifyUrl (新增)                  | notifyUrl (新增)                  | -                             | 支付异步回调地址 (新增)   |
   | Pay     | payScoreNotifyUrl                | payScoreNotifyUrl                | -                             | 支付分回调地址         |
   | Pay     | payScorePermissionNotifyUrl (新增) | payScorePermissionNotifyUrl (新增) | -                             | 支付分授权回调地址 (新增)  |
