@@ -1,4 +1,12 @@
 
+## AI 项目导览（DeepWiki）
+
+[![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/binarywang/WxJava)
+
+[DeepWiki](https://deepwiki.com/binarywang/WxJava) 基于 WxJava 源码自动生成项目概览、模块关系、架构图和源码索引，适合快速了解项目整体结构，或通过 **Ask Devin** 提问探索代码。
+
+> DeepWiki 内容由 AI 自动生成，可能与最新代码或人工维护文档存在差异。涉及 API 用法、版本兼容性和生产配置时，请以源码、README 及本 Wiki 的模块文档为准。
+
 ## 各模块开发文档
 1. [微信公众号(mp) （包含网页授权、网站登录等相关接口）](0_%E5%85%AC%E4%BC%97%E5%8F%B7%E5%BC%80%E5%8F%91%E6%96%87%E6%A1%A3)
 1. [企业微信(cp)](0_%E4%BC%81%E4%B8%9A%E5%8F%B7%E5%BC%80%E5%8F%91%E6%96%87%E6%A1%A3)
